@@ -1,0 +1,8 @@
+{
+    "Model": "Custom CNN",
+    "Accuracy": 0.7559000253677368,
+    "Precision": 0.7581451604995293,
+    "Recall": 0.7559,
+    "F1-Score": 0.7564314427046316,
+    "Training Time": 276.83748149871826
+}
